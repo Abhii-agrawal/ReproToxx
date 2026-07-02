@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+rdkit
+scikit-learn
+numpy
+pandas
+joblib
+python-multipart
+openpyxl
+Pillow
+fpdf2
+python-dotenv
