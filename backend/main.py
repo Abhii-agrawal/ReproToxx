@@ -22,17 +22,11 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# CORS configuration
-cors_origins_str = os.getenv("CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000")
-origins = [origin.strip() for origin in cors_origins_str.split(",") if origin.strip()]
-# Fallback to wildcard in development if empty
-if not origins:
-    origins = ["*"]
-
+# CORS configuration - Allow all origins to make deployment zero-config and bulletproof
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,
-    allow_credentials=True,
+    allow_origins=["*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
