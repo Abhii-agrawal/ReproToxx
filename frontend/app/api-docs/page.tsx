@@ -135,7 +135,7 @@ export default function ApiDocs() {
         model_version: "RF-Improved-v1.0",
         timestamp: "2026-07-01T12:00:00Z",
         processing_time_ms: 12.5,
-        ai_interpretation: "ReproToxx AI predicts this compound is non-toxic to reproductive systems..."
+        ai_interpretation: "DARTToxxAI predicts this compound is non-toxic to reproductive systems..."
       }, null, 2),
       tryable: true,
       tryPayload: { smiles: "CCO" }
@@ -157,7 +157,7 @@ export default function ApiDocs() {
         model_version: "RF-Improved-v1.0",
         timestamp: "2026-07-01T12:00:00Z",
         processing_time_ms: 12.5,
-        ai_interpretation: "ReproToxx AI predicts this compound is non-toxic..."
+        ai_interpretation: "DARTToxxAI predicts this compound is non-toxic..."
       }, null, 2),
       responseBody: "Binary File Stream (application/pdf)",
       tryable: false

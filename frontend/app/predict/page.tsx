@@ -173,7 +173,7 @@ export default function Predict() {
       const fileURL = URL.createObjectURL(file);
       const link = document.createElement("a");
       link.href = fileURL;
-      link.setAttribute("download", `ReproToxx_Report_${result.smiles.slice(0, 8)}.pdf`);
+      link.setAttribute("download", `DARTToxxAI_Report_${result.smiles.slice(0, 8)}.pdf`);
       document.body.appendChild(link);
       link.click();
       link.parentNode?.removeChild(link);
@@ -250,7 +250,7 @@ export default function Predict() {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", "reprotoxx_batch_results.csv");
+    link.setAttribute("download", "darttoxxai_batch_results.csv");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -270,7 +270,7 @@ export default function Predict() {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", "reprotoxx_prediction_history.csv");
+    link.setAttribute("download", "darttoxxai_prediction_history.csv");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

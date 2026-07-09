@@ -1,6 +1,6 @@
-# ReproToxx AI — Reproductive Toxicity Prediction Platform
+# DARTToxxAI — Reproductive Toxicity Prediction Platform
 
-ReproToxx AI is a production-quality, full-stack web application designed for predicting whether chemical compounds are reproductively toxic or non-toxic based on their SMILES strings. It incorporates a machine learning model built on ECFP4 molecular fingerprints and key physical molecular descriptors.
+DARTToxxAI is a production-quality, full-stack web application designed for predicting whether chemical compounds are reproductively toxic or non-toxic based on their SMILES strings. It incorporates a machine learning model built on ECFP4 molecular fingerprints and key physical molecular descriptors.
 
 ## Results & Validation
 

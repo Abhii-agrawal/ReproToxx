@@ -17,7 +17,7 @@ logging.basicConfig(
 logger = logging.getLogger("main")
 
 app = FastAPI(
-    title="ReproToxx AI Backend",
+    title="DARTToxxAI Backend",
     description="REST API for predicting reproductive toxicity of chemical compounds from SMILES strings",
     version="1.0.0"
 )
@@ -40,14 +40,14 @@ app.include_router(report_router, prefix="/api", tags=["Reports"])
 
 @app.on_event("startup")
 def startup_event():
-    logger.info("Initializing ReproToxx AI Backend services...")
+    logger.info("Initializing DARTToxxAI Backend services...")
     load_model_artifacts()
     logger.info("Service initialized.")
 
 @app.get("/")
 def read_root():
     return {
-        "message": "Welcome to ReproToxx AI Backend",
+        "message": "Welcome to DARTToxxAI Backend",
         "docs_url": "/docs",
         "health_check": "/api/health"
     }

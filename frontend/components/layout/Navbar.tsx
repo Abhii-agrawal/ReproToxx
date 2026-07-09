@@ -53,7 +53,7 @@ export default function Navbar() {
               <Dna className="w-5 h-5 animate-pulse-slow" />
             </div>
             <span className="font-bold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-primary-blue to-secondary-purple bg-clip-text text-transparent">
-              ReproToxx AI
+              DARTToxxAI
             </span>
           </Link>
 
@@ -105,7 +105,7 @@ export default function Navbar() {
             )}
 
             <a
-              href="https://github.com/reprotoxx-ai"
+              href="https://github.com/Abhii-agrawal/DARTToxxAI"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center space-x-1.5 px-4 py-2 rounded-lg text-sm font-medium text-white bg-gradient-to-r from-primary-blue to-secondary-purple hover:opacity-95 transition-opacity shadow-md"
@@ -169,7 +169,7 @@ export default function Navbar() {
                 API Reference (Swagger)
               </Link>
               <a
-                href="https://github.com/reprotoxx-ai"
+                href="https://github.com/Abhii-agrawal/DARTToxxAI"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-center py-2.5 rounded-lg text-white bg-gradient-to-r from-primary-blue to-secondary-purple shadow-md font-medium"

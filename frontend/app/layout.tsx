@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ReproToxx AI — AI-Powered Reproductive Toxicity Prediction",
+  title: "DARTToxxAI — AI-Powered Reproductive Toxicity Prediction",
   description: "Screen and predict reproductive toxicity (DART) of chemical compounds from SMILES strings using a 500-tree Random Forest Classifier, ECFP4 Morgan fingerprints, and RDKit physicochemical descriptors.",
   keywords: [
     "Reproductive Toxicity",

@@ -389,7 +389,7 @@ export default function Dashboard() {
       {/* Model Performance Comparison table */}
       <div className="p-6 rounded-2xl border border-border-base bg-bg-surface shadow-sm space-y-6">
         <div>
-          <h3 className="text-lg font-bold text-slate-800 dark:text-white">ReproToxx AI Model Performance</h3>
+          <h3 className="text-lg font-bold text-slate-800 dark:text-white">DARTToxxAI Model Performance</h3>
           <p className="text-xs text-slate-400 mt-1">Comparison metrics of holdout testing vs independent external validation splits.</p>
         </div>
 

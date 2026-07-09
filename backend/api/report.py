@@ -61,7 +61,7 @@ class ScienceReportPDF(FPDF):
         self.set_xy(10, 4)
         self.set_text_color(255, 255, 255)
         self.set_font("Helvetica", "B", 12)
-        self.cell(0, 10, "ReproToxx AI — Molecular Toxicity Assessment Report", ln=True)
+        self.cell(0, 10, "DARTToxxAI — Molecular Toxicity Assessment Report", ln=True)
         self.ln(12)
 
     def footer(self):
@@ -73,7 +73,7 @@ class ScienceReportPDF(FPDF):
         self.ln(2)
         self.set_font("Helvetica", "I", 8)
         self.set_text_color(100, 100, 100)
-        self.cell(0, 5, "ReproToxx AI © 2025 | For Research Purposes Only", align="L")
+        self.cell(0, 5, "DARTToxxAI © 2025 | For Research Purposes Only", align="L")
         self.set_x(10)
         self.cell(0, 5, f"Report ID: {self.report_uuid} | Generated: {self.generation_time}", align="R")
 
@@ -255,7 +255,7 @@ def generate_pdf_report(result: PredictionResponse):
         pdf.set_draw_color(226, 232, 240) # Slate-200
         pdf.set_text_color(71, 85, 105)
         pdf.set_font("Helvetica", "B", 9)
-        pdf.cell(0, 8, "  To trace research, access code, or verify performance: SCAN / CLICK HERE", border=1, fill=True, ln=True, align="C", link="https://github.com/reprotoxx-ai")
+        pdf.cell(0, 8, "  To trace research, access code, or verify performance: SCAN / CLICK HERE", border=1, fill=True, ln=True, align="C", link="https://github.com/Abhii-agrawal/DARTToxxAI")
 
         # Output PDF to bytes
         pdf_bytes = pdf.output(dest='S')
@@ -270,7 +270,7 @@ def generate_pdf_report(result: PredictionResponse):
         return StreamingResponse(
             io.BytesIO(pdf_bytes),
             media_type="application/pdf",
-            headers={"Content-Disposition": f"attachment; filename=ReproToxx_Report_{pdf.report_uuid[:8]}.pdf"}
+            headers={"Content-Disposition": f"attachment; filename=DARTToxxAI_Report_{pdf.report_uuid[:8]}.pdf"}
         )
         
     except Exception as e:

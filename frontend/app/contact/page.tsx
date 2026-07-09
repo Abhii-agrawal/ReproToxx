@@ -67,7 +67,7 @@ export default function Contact() {
               <p>Varanasi, Uttar Pradesh, India - 221005</p>
               <p className="flex items-center space-x-1.5 pt-1">
                 <Mail className="w-4 h-4 text-slate-400" />
-                <span className="text-primary-blue">support@reprotoxx.ai</span>
+                <span className="text-primary-blue">support@darttoxxai.ai</span>
               </p>
             </div>
           </div>
@@ -82,12 +82,12 @@ export default function Contact() {
               Contribute to the modeling pipelines, report bugs, or request features in our GitHub repository issues.
             </p>
             <a
-              href="https://github.com/reprotoxx-ai"
+              href="https://github.com/Abhii-agrawal/DARTToxxAI"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center text-xs font-semibold text-primary-blue hover:underline"
             >
-              <span>Access ReproToxx Github</span>
+              <span>Access DARTToxxAI GitHub</span>
               <span className="ml-1">→</span>
             </a>
           </div>

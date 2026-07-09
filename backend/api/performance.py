@@ -60,8 +60,8 @@ def get_performance_metrics() -> Dict[str, Any]:
             {"method": "VEGA CAESAR", "accuracy": 59.57, "source": "Regulatory screening tool"},
             {"method": "P&G DART", "accuracy": 70.10, "source": "Regulatory screening tool"},
             {"method": "Paper GCN (2025)", "accuracy": 81.19, "source": "Lee et al., Nature Sci. Reports"},
-            {"method": "ReproToxx RF (Internal)", "accuracy": 83.50, "source": "This work (internal)"},
-            {"method": "ReproToxx RF (External)", "accuracy": 89.67, "source": "This work (external)"}
+            {"method": "DARTToxxAI RF (Internal)", "accuracy": 83.50, "source": "This work (internal)"},
+            {"method": "DARTToxxAI RF (External)", "accuracy": 89.67, "source": "This work (external)"}
         ],
         "molecular_complexity": {
             "training_mean_heavy_atoms": 18.6,

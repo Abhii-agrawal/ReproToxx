@@ -67,7 +67,7 @@ export default function Documentation() {
             </h2>
             <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 space-y-3 leading-relaxed">
               <p>
-                ReproToxx AI is a virtual molecular screening tool built to estimate reproductive and developmental toxicity (DART) of organic chemical structures. The application runs a machine learning pipeline replicating trained parameters in a binary classification setting.
+                DARTToxxAI is a virtual molecular screening tool built to estimate reproductive and developmental toxicity (DART) of organic chemical structures. The application runs a machine learning pipeline replicating trained parameters in a binary classification setting.
               </p>
               <p>
                 To begin screening, navigate to the <a href="/predict" className="text-primary-blue hover:underline">Predictor Screen</a>, enter a molecular structure in standard SMILES format, and click "Analyze Molecule".

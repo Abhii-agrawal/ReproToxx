@@ -26,7 +26,7 @@ export const useStore = create<StoreState>()(
       clearHistory: () => set({ history: [] }),
     }),
     {
-      name: 'reprotoxx-history-store',
+      name: 'darttoxxai-history-store',
     }
   )
 );

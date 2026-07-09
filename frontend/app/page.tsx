@@ -84,7 +84,7 @@ export default function Home() {
     },
     {
       title: "AI Advantage",
-      desc: "ReproToxx AI performs predictions in milliseconds, enables batch chemical screening, and achieves 83.50% test accuracy — within 1.69% of state-of-the-art graph neural networks.",
+      desc: "DARTToxxAI performs predictions in milliseconds, enables batch chemical screening, and achieves 83.50% test accuracy — within 1.69% of state-of-the-art graph neural networks.",
       icon: <Zap className="w-6 h-6 text-teal-500" />
     }
   ];
@@ -148,7 +148,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: 0.1 }}
                 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight"
               >
-                <span className="block text-slate-800 dark:text-white">ReproToxx AI</span>
+                <span className="block text-slate-800 dark:text-white">DARTToxxAI</span>
                 <span className="block mt-1 bg-gradient-to-r from-primary-blue via-secondary-purple to-accent-cyan bg-clip-text text-transparent text-3xl sm:text-4xl lg:text-5xl font-bold">
                   AI-Powered Reproductive Toxicity Prediction
                 </span>
@@ -248,7 +248,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center space-y-3 mb-16">
             <h2 className="text-3xl font-bold tracking-tight text-slate-800 dark:text-white sm:text-4xl">
-              How ReproToxx AI Works
+              How DARTToxxAI Works
             </h2>
             <p className="text-slate-500 dark:text-slate-400 max-w-xl mx-auto text-sm sm:text-base">
               A comprehensive screening workflow translating molecular SMILES arrays into risk assessments.
@@ -389,7 +389,7 @@ export default function Home() {
                 Academic & Research Foundation
               </h2>
               <p className="text-sm sm:text-base text-slate-500 dark:text-slate-400 leading-relaxed">
-                ReproToxx AI is built on the **DARTQSAR** database compiled by Lee et al. (published in **Nature Scientific Reports, May 2025**). The study maps developmental and reproductive toxicity profiles for over 4,500 organic compounds.
+                DARTToxxAI is built on the **DARTQSAR** database compiled by Lee et al. (published in **Nature Scientific Reports, May 2025**). The study maps developmental and reproductive toxicity profiles for over 4,500 organic compounds.
               </p>
               <p className="text-sm sm:text-base text-slate-500 dark:text-slate-400 leading-relaxed">
                 While the original paper focused on complex graph-convolution neural networks (GCN) reaching 81.19% accuracy, our work leverages a refined Random Forest ensemble leveraging Morgan ECFP4 fingerprints and 20 critical physicochemical descriptors, achieving a clean **83.50% Holdout Test accuracy** and showing superb generalization on external independent evaluation datasets.

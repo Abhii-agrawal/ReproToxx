@@ -38,7 +38,7 @@ export default function Footer() {
                 <Dna className="w-4 h-4" />
               </div>
               <span className="font-bold text-lg text-slate-800 dark:text-white">
-                ReproToxx AI
+                DARTToxxAI
               </span>
             </div>
             <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
@@ -99,7 +99,7 @@ export default function Footer() {
             <p className="text-sm text-slate-600 dark:text-slate-300">
               Indian Institute of Technology (BHU), Varanasi, India.
               <br />
-              Email: <span className="text-primary-blue">support@reprotoxx.ai</span>
+              Email: <span className="text-primary-blue">support@darttoxxai.ai</span>
             </p>
             <div className="p-3.5 rounded-lg bg-red-50/50 dark:bg-red-950/20 border border-red-200/50 dark:border-red-900/30">
               <span className="text-xs text-red-800 dark:text-red-300 leading-normal block">
@@ -111,7 +111,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-border-base flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
           <p>
-            &copy; {currentYear} ReproToxx AI. All rights reserved. Developed for research validation.
+            &copy; {currentYear} DARTToxxAI. All rights reserved. Developed for research validation.
           </p>
           <div className="flex items-center space-x-4">
             <span>Research Purposes Only</span>

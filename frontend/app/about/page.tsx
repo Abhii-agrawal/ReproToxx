@@ -32,7 +32,7 @@ export default function About() {
           <span>IIT BHU Internship Project</span>
         </div>
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-800 dark:text-white sm:text-4xl">
-          About ReproToxx AI
+          About DARTToxxAI
         </h1>
         <p className="text-slate-500 dark:text-slate-400 text-sm max-w-xl mx-auto">
           Translating peer-reviewed chemistry research into predictive diagnostic and screening software.
@@ -44,7 +44,7 @@ export default function About() {
         <h2 className="text-lg font-bold text-slate-800 dark:text-white">Project Background & Story</h2>
         <div className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 space-y-3 leading-relaxed">
           <p>
-            ReproToxx AI was developed as an academic internship research project at the <strong>Indian Institute of Technology (BHU), Varanasi</strong>. The goal of the project was to evaluate whether tabular machine learning models combining Circular Morgan fingerprints and global physical properties could compete with heavy, data-intensive graph deep learning setups.
+            DARTToxxAI was developed as an academic internship research project at the <strong>Indian Institute of Technology (BHU), Varanasi</strong>. The goal of the project was to evaluate whether tabular machine learning models combining Circular Morgan fingerprints and global physical properties could compete with heavy, data-intensive graph deep learning setups.
           </p>
           <p>
             By replicates of the **DARTQSAR** Nature Scientific Reports (Lee et al., 2025) dataset, our research proved that a carefully tuned Random Forest Classifier utilizing 2,068 features achieves an **83.50% test accuracy**, matching or exceeding published graph convolution accuracies (81.19%) while running predictions in milliseconds on standard CPU hardware.
@@ -93,7 +93,7 @@ export default function About() {
         
         <div className="pt-4 border-t border-border-base flex justify-center">
           <a
-            href="https://github.com/reprotoxx-ai"
+            href="https://github.com/Abhii-agrawal/DARTToxxAI"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center space-x-2 px-5 py-2.5 rounded-xl text-xs font-semibold text-white bg-slate-800 hover:bg-slate-900 shadow transition-colors"

@@ -48,7 +48,7 @@ def generate_ai_interpretation(
     if confidence > 80.0:
         if prediction_label == 1:
             return (
-                f"ReproToxx AI predicts this compound is reproductively toxic with "
+                f"DARTToxxAI predicts this compound is reproductively toxic with "
                 f"{conf_fmt}% confidence. The molecular features — particularly {features_str} — "
                 f"align with patterns associated with reproductive toxicity in the DARTQSAR "
                 f"training dataset of 4,503 validated compounds.\n\n"
@@ -57,7 +57,7 @@ def generate_ai_interpretation(
             )
         else:
             return (
-                f"ReproToxx AI predicts this compound is non-toxic to reproductive "
+                f"DARTToxxAI predicts this compound is non-toxic to reproductive "
                 f"systems with {conf_fmt}% confidence. The molecular profile does not exhibit "
                 f"characteristic patterns of reproductive toxicants observed in the "
                 f"training dataset.\n\n"
@@ -67,7 +67,7 @@ def generate_ai_interpretation(
     else:
         # 50% to 80% confidence
         return (
-            f"ReproToxx AI predicts {pred_str} with {conf_fmt}% confidence. "
+            f"DARTToxxAI predicts {pred_str} with {conf_fmt}% confidence. "
             f"This is a borderline prediction — the molecular features show mixed "
             f"signals relative to training data patterns. Manual expert review "
             f"and additional experimental testing are strongly recommended."
